@@ -61,4 +61,3 @@ Dates and details as currently listed on the site.
 - [GDG emblem SVG](https://nyp-gdg.com/gdg-emblem.svg): favicon and inline logo mark.
 - [GDG logo, light background SVG](https://nyp-gdg.com/gdg-logo-light.svg)
 - [GDG logo, dark background SVG](https://nyp-gdg.com/gdg-logo-dark.svg)
-- The site embeds an AI chat assistant backed by the Google Gemini API; conversation content is sent from the visitor's browser.
