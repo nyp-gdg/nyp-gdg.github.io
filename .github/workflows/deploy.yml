@@ -26,8 +26,6 @@ jobs:
         run: pnpm install --frozen-lockfile
       - name: Build Project
         run: pnpm run build
-        env:
-          VITE_GEMINI_API_KEY: ${{ secrets.VITE_GEMINI_API_KEY }} # Add to Secrets
       - name: Upload Artifacts
         uses: actions/upload-pages-artifact@v3
         with:

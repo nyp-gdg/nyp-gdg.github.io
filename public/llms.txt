@@ -1,0 +1,63 @@
+# GDG on Campus - Nanyang Polytechnic
+
+> A student-led Google Developer Group at Nanyang Polytechnic in Singapore. We run free, hands-on workshops, hackathons and speaker sessions on Google technologies (Firebase, Gemini, Flutter, Maps Platform, Chrome APIs) for NYP students of every skill level.
+
+**Canonical URL:** https://nyp-gdg.com/
+**Format note:** this is a single-page site. The sections below are anchors on `/`, not separate documents.
+**Disclaimer:** GDG on Campus Nanyang Polytechnic is an independent student group; activities and opinions should in no way be linked to Google, the corporation.
+
+## Organisation
+
+- Name: GDG on Campus - Nanyang Polytechnic (formerly DSC NYP)
+- Type: Student club at Nanyang Polytechnic
+- Address: 180 Ang Mo Kio Avenue 8, Singapore 569830
+- Members: 304+ active
+- Track record: 20+ events hosted, 50+ projects completed, 5+ years active
+- Activities: hands-on technical workshops, speaker and career sessions, hackathons, project showcases, peer mentoring
+- Cost to join: free for NYP students
+
+## Pages
+
+- [Home](https://nyp-gdg.com/): landing page with mission, event listings and how to join.
+- [Mission](https://nyp-gdg.com/#mission): four pillars — hands-on learning, community building, bridging theory and practice, career development.
+- [Events](https://nyp-gdg.com/#events): upcoming and past events with dates, type and difficulty level.
+- [About](https://nyp-gdg.com/#about): why join, member benefits and impact statistics.
+
+## Upcoming events
+
+Dates and details as currently listed on the site.
+
+- **Sign In with Google with Python Flask** — 2026-11-14, workshop, Beginner. Build robust authentication systems including SSO and OAuth2 by developing a functional Flask application from the ground up.
+- **Hand Gesture Control Chrome Extension Workshop** — 2027-01-16, workshop, Beginner. Build an interactive Chrome extension that uses computer vision to control browser actions with hand gestures.
+- **TensorFlow Workshop** — 2027-04-05, workshop, Intermediate. Deep dive into machine learning fundamentals and practical use of TensorFlow for training models in a 4-hour workshop.
+
+## Past events
+
+- **Unlock the Power of Firebase AI** — 2025-12-10, workshop. Firebase AI capabilities and how to integrate them into applications.
+- **Google Maps API Workshop** — 2025-06-16, workshop. Integrating Google Maps into web and mobile applications with hands-on exercises.
+- **Build With AI NYP Bootcamp** — 2025-05-09, workshop. Intensive bootcamp on AI/ML fundamentals with Google tools.
+- **SCS Career Mentoring** — 2024-11-03, speaker session. Career mentoring with the Singapore Computer Society.
+- **Flutter Forward Extended NYP** — 2024-03-15, workshop. Extended viewing and discussion of Flutter Forward announcements with live coding demos.
+- **DevFest NYP 2023** — 2023-11-18, hackathon/festival. Annual developer festival with talks, workshops and networking.
+
+## Join and contact
+
+- [Official GDG community page (primary join link)](https://gdg.community.dev/gdg-on-campus-nanyang-polytechnic-singapore-singapore/)
+- [Discord](https://discord.gg/cmc5zychJT)
+- [LinkedIn](https://www.linkedin.com/company/dsc-nyp/)
+- [Instagram](https://www.instagram.com/nyp_dsc)
+- [Nanyang Polytechnic](https://www.nyp.edu.sg/)
+- [Google Developers Group](https://developers.google.com/community/gdg)
+
+## Machine-readable resources
+
+- [robots.txt](https://nyp-gdg.com/robots.txt): all crawlers allowed. Content-Signal grants `search=yes, ai-input=yes, ai-train=yes`.
+- [sitemap.xml](https://nyp-gdg.com/sitemap.xml): canonical URL list.
+- This file ([llms.txt](https://nyp-gdg.com/llms.txt)): plain-markdown summary of the site, intended for LLM and agent ingestion.
+
+## Optional
+
+- [Site banner image, 1440px](https://nyp-gdg.com/assets/brand/gdg-header-1440.png): Open Graph share image.
+- [GDG emblem SVG](https://nyp-gdg.com/gdg-emblem.svg): favicon and inline logo mark.
+- [GDG logo, light background SVG](https://nyp-gdg.com/gdg-logo-light.svg)
+- [GDG logo, dark background SVG](https://nyp-gdg.com/gdg-logo-dark.svg)
