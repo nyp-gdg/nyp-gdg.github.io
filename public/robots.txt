@@ -1,0 +1,50 @@
+# robots.txt for https://nyp-gdg.com/
+# GDG on Campus - Nanyang Polytechnic
+#
+# Policy: this site is public and we want it indexed, cited and read.
+# Every crawler listed below (and every other crawler) is allowed everywhere.
+#
+# Content-Signal lines declare our permissions under https://contentsignals.org/
+# for the three uses: search, ai-input and ai-train. All are granted (yes).
+# Unrecognised field lines MUST be ignored by robots.txt parsers (RFC 9309
+# section 2.3.1.3), so publishing them is safe for existing crawlers.
+#
+# Bot-specific groups are listed before User-agent: * so that parsers which
+# apply only the first matching group still read the specific rules.
+
+# --- AI search crawlers: ground answers shown in AI search results ---
+# Blocking these removes the site from AI-generated answers.
+User-agent: OAI-SearchBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: GoogleOther
+Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
+# --- AI training crawlers ---
+User-agent: GPTBot
+User-agent: ChatGPT
+User-agent: OAI-AdsBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Amazonbot
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
+# --- User-triggered fetchers (retrieve a page when a user asks for it) ---
+User-agent: ChatGPT-User
+User-agent: Claude-User
+User-agent: Perplexity-User
+Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
+# --- Everyone else, including human search engines ---
+User-agent: *
+Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
+Sitemap: https://nyp-gdg.com/sitemap.xml
