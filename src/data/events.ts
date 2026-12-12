@@ -11,14 +11,6 @@ export interface Event {
 
 export const upcomingEvents: Event[] = [
   {
-    id: "1",
-    title: "Sign In with Google with Python Flask",
-    description: "Learn how to build robust authentication systems, including SSO and OAuth2, by developing a functional Flask application from the ground up in this hands-on workshop.",
-    date: "2026-11-14",
-    type: "workshop",
-    level: "Beginner"
-  },
-  {
     id: "2",
     title: "Hand Gesture Control Chrome Extension Workshop",
     description: "Build an interactive Chrome extension that leverages computer vision to navigate and control browser actions with hand gestures.",
@@ -37,6 +29,14 @@ export const upcomingEvents: Event[] = [
 ];
 
 export const pastEvents: Event[] = [
+  {
+    id: "1",
+    title: "Sign In with Google with Python Flask",
+    description: "Learn how to build robust authentication systems, including SSO and OAuth2, by developing a functional Flask application from the ground up in this hands-on workshop.",
+    date: "2026-11-14",
+    type: "workshop",
+    level: "Beginner"
+  },
   {
     id: "4",
     title: "Unlock the Power of Firebase AI",

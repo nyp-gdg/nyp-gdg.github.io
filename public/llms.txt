@@ -27,12 +27,12 @@
 
 Dates and details as currently listed on the site.
 
-- **Sign In with Google with Python Flask** — 2026-11-14, workshop, Beginner. Build robust authentication systems including SSO and OAuth2 by developing a functional Flask application from the ground up.
 - **Hand Gesture Control Chrome Extension Workshop** — 2027-01-16, workshop, Beginner. Build an interactive Chrome extension that uses computer vision to control browser actions with hand gestures.
 - **TensorFlow Workshop** — 2027-04-05, workshop, Intermediate. Deep dive into machine learning fundamentals and practical use of TensorFlow for training models in a 4-hour workshop.
 
 ## Past events
 
+- **Sign In with Google with Python Flask** — 2026-11-14, workshop, Beginner. Learn how to build robust authentication systems, including SSO and OAuth2, by developing a functional Flask application from the ground up.
 - **Unlock the Power of Firebase AI** — 2025-12-10, workshop. Firebase AI capabilities and how to integrate them into applications.
 - **Google Maps API Workshop** — 2025-06-16, workshop. Integrating Google Maps into web and mobile applications with hands-on exercises.
 - **Build With AI NYP Bootcamp** — 2025-05-09, workshop. Intensive bootcamp on AI/ML fundamentals with Google tools.
@@ -45,7 +45,7 @@ Dates and details as currently listed on the site.
 - [Official GDG community page (primary join link)](https://gdg.community.dev/gdg-on-campus-nanyang-polytechnic-singapore-singapore/)
 - [Discord](https://discord.gg/cmc5zychJT)
 - [LinkedIn](https://www.linkedin.com/company/dsc-nyp/)
-- [Instagram](https://www.instagram.com/nyp_dsc)
+- [Instagram](https://www.instagram.com/gdg_nyp)
 - [Nanyang Polytechnic](https://www.nyp.edu.sg/)
 - [Google Developers Group](https://developers.google.com/community/gdg)
 
