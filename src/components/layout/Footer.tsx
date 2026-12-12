@@ -35,7 +35,7 @@ const socialLinks = [
   },
   {
     name: "Instagram",
-    href: "https://www.instagram.com/nyp_dsc",
+    href: "https://www.instagram.com/gdg_nyp",
     icon: InstagramIcon,
   },
 ] as const;

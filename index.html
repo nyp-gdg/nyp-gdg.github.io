@@ -11,6 +11,26 @@
     <title>GDG on Campus Nanyang Polytechnic</title>
     <link rel="canonical" href="https://nyp-gdg.com/" />
 
+    <!-- Hero banner sizes must mirror the <picture> sources in src/components/sections/Hero.tsx -->
+    <link
+      rel="preload"
+      as="image"
+      href="https://nyp-gdg.com/assets/brand/gdg-header-640.png"
+      media="(max-width: 640px)"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="https://nyp-gdg.com/assets/brand/gdg-header-1440.png"
+      media="(min-width: 641px) and (max-width: 1440px)"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="https://nyp-gdg.com/assets/brand/gdg-header-2650.png"
+      media="(min-width: 1441px)"
+    />
+
     <!-- Static-host stand-ins for RFC 8288 Link response headers, which GitHub Pages cannot emit. -->
     <link
       rel="alternate"
